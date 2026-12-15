@@ -1,0 +1,310 @@
+/* Main page */
+body {
+    background-color: var(--color-dark, #0c0c16);
+    color: var(--color-text, #f7f7ff);
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+main h1 {
+    color: var(--color-primary, #6666ff);
+    font-size: 32px;
+}
+
+main > p {
+    color: var(--color-muted, #b8b8c8);
+    margin-bottom: 45px;
+}
+
+/* Each department */
+.department-roadmap {
+    margin-bottom: 55px;
+}
+
+.department-roadmap > h2 {
+    color: var(--color-columbia, #c9e8ff);
+    margin-bottom: 25px;
+    font-size: 25px;
+}
+
+/* Three roadmap levels inside each department */
+.roadmap-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    align-items: start;
+}
+
+.roadmap-level {
+    background-color: var(--color-surface, #171725);
+    border: 1px solid var(--color-border, rgba(201, 232, 255, 0.18));
+    border-radius: 18px;
+    padding: 20px;
+    position: relative;
+    min-width: 0;
+}
+
+.roadmap-level > h3 {
+    color: var(--color-primary, #6666ff);
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+/* Skill cards */
+.skill-card {
+    background-color: var(--color-dark, #0c0c16);
+    border: 1px solid var(--color-border, rgba(201, 232, 255, 0.18));
+    border-radius: 18px;
+    padding: 18px;
+    margin-bottom: 18px;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.skill-card:last-child {
+    margin-bottom: 0;
+}
+
+.skill-card h4 {
+    color: var(--color-columbia, #c9e8ff);
+    font-size: 17px;
+    margin-top: 0;
+}
+
+.skill-card p {
+    color: var(--color-muted, #b8b8c8);
+    font-size: 14px;
+}
+
+/* Hover effect */
+.skill-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--color-primary, #6666ff);
+    box-shadow: 0 8px 20px rgba(102, 102, 255, 0.2);
+}
+
+/* Completion button */
+.complete-btn {
+    background-color: var(--color-primary, #6666ff);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.complete-btn:hover {
+    background-color: var(--color-periwinkle, #b0baff);
+    color: var(--color-dark, #0c0c16);
+}
+
+/* Connector between Beginner, Intermediate and Advanced */
+.roadmap-level:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: -26px;
+    width: 26px;
+    border-top: 2px dashed var(--color-primary, #6666ff);
+}
+
+/* Tablet and mobile */
+@media (max-width: 850px) {
+    .roadmap-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .roadmap-level:not(:last-child)::after {
+        top: auto;
+        right: 50%;
+        bottom: -21px;
+        width: 0;
+        height: 20px;
+        border-top: none;
+        border-right: 2px dashed var(--color-primary, #6666ff);
+    }
+}
+
+@media (max-width: 480px) {
+    main {
+        padding: 28px 14px;
+    }
+
+    main h1 {
+        font-size: 26px;
+    }
+
+    .department-roadmap > h2 {
+        font-size: 21px;
+    }
+
+    .roadmap-level {
+        padding: 15px;
+    }
+}
+
+
+/* Interactive Engineering Theme */
+
+body {
+    background: radial-gradient(
+        ellipse at top,
+        #17172f,
+        #0c0c16 65%
+    );
+    min-height: 100vh;
+}
+
+#network,
+#spotlight {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+#network {
+    z-index: 0;
+    opacity: 0.5;
+}
+
+#spotlight {
+    z-index: 1;
+}
+
+main {
+    position: relative;
+    z-index: 2;
+}
+
+main h1 {
+    font-size: clamp(30px, 5vw, 52px);
+    background: linear-gradient(
+        120deg, #ffffff, #B0BAFF, #6666FF
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.department-roadmap {
+    padding-top: 35px;
+}
+
+.department-roadmap > h2 {
+    letter-spacing: 0.5px;
+}
+
+.roadmap-level {
+    background: rgba(23, 23, 37, 0.8);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+.skill-card {
+    background: linear-gradient(
+        145deg,
+        rgba(102, 102, 255, 0.09),
+        rgba(12, 12, 22, 0.95)
+    );
+    transition: transform 0.2s,
+                border-color 0.3s,
+                box-shadow 0.3s;
+}
+
+.skill-card:hover {
+    border-color: #B0BAFF;
+    box-shadow: 0 0 25px rgba(102, 102, 255, 0.25);
+}
+
+.complete-btn {
+    background: linear-gradient(
+        135deg, #6666FF, #5050cc
+    );
+    box-shadow: 0 4px 15px rgba(102, 102, 255, 0.2);
+}
+
+.reveal {
+    opacity: 0;
+    translate: 0 25px;
+    transition: opacity 0.7s, translate 0.7s,
+                transform 0.2s, box-shadow 0.3s;
+}
+
+.reveal.visible {
+    opacity: 1;
+    translate: 0 0;
+}
+
+#scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background: linear-gradient(
+        90deg, #6666FF, #B0BAFF, #B9F0D7
+    );
+    z-index: 1000;
+    box-shadow: 0 0 15px #6666FF;
+}
+
+#back-to-top {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 45px;
+    height: 45px;
+    border-radius: 12px;
+    border: 1px solid #6666FF;
+    background: #171725;
+    color: #B0BAFF;
+    font-size: 22px;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s;
+    z-index: 1000;
+}
+
+#back-to-top.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+#back-to-top:hover {
+    background: #6666FF;
+    color: white;
+}
+.roadmap-back {
+    text-align: start;
+    margin-bottom: 35px;
+}
+
+.back-departments {
+    display: inline-block;
+    padding: 10px 18px;
+    background: #6666FF;
+    color: white;
+    border-radius: 12px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.back-departments:hover {
+    background: #5555DD;
+    transform: translateY(-3px);
+    box-shadow: 0 0 20px rgba(102,102,255,0.4);
+}
