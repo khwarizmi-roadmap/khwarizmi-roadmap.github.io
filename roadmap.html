@@ -8,10 +8,100 @@
     <link rel="stylesheet" href="css/roadmap.css">
     <link rel="stylesheet" href="css/progress.css">
     <link rel="stylesheet" href="css/details.css">
+    <link rel="stylesheet" href="css/site-upgrade.css">
+<script src="js/site-upgrade.js" defer></script>
 </head>
 
 <body>
+<header class="navbar">
+
+    <a href="index.html" class="logo">
+
+        <svg class="brand-icon"
+             viewBox="0 0 64 64"
+             aria-hidden="true">
+
+            <g fill="none"
+               stroke="#B0BAFF"
+               stroke-width="2.5"
+               stroke-linejoin="round">
+
+                <path d="M32 3 L57 17 V47
+                         L32 61 L7 47 V17 Z"/>
+
+                <path d="M7 17 L32 32 L57 17
+                         M32 32 V61"/>
+
+                <path d="M32 3 V17 L19 25 V40
+                         L32 47 L45 40 V25 L32 17"/>
+
+            </g>
+
+            <g fill="#6666FF">
+                <circle cx="32" cy="3" r="3"/>
+                <circle cx="7" cy="17" r="3"/>
+                <circle cx="57" cy="17" r="3"/>
+                <circle cx="32" cy="32" r="3"/>
+                <circle cx="32" cy="61" r="3"/>
+            </g>
+
+        </svg>
+
+        <span class="brand-name">
+            ENG<span>.</span>ROADMAP
+        </span>
+
+    </a>
+
+    <button class="menu-toggle"
+            id="menu-toggle"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+            aria-controls="nav-links">
+
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </button>
+
+    <nav class="nav-links" id="nav-links">
+
+        <a href="index.html">Home</a>
+
+        <a href="majors.html">Departments</a>
+
+        <a href="roadmap.html">Roadmap</a>
+
+        <a href="index.html#about">About</a>
+
+        <a href="index.html#process">How It Works</a>
+
+        <a href="index.html#contact">Connect</a>
+
+        <a href="index.html?profile=1">
+            Student Profile
+        </a>
+
+        <button type="button" id="site-language">
+            AR
+        </button>
+
+        <button type="button"
+                id="site-theme"
+                aria-label="Change theme">
+            ☀
+        </button>
+
+    </nav>
+
+</header>
     <main>
+        <div class="roadmap-back">
+    <a href="majors.html" class="back-departments">
+        ← Back to Departments
+    </a>
+</div>
         <h1>Engineering Learning Roadmap</h1>
         <p>Follow your learning journey step by step.</p>
 

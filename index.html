@@ -9,6 +9,8 @@
 
     <link rel="stylesheet" href="css/home.css">
     <script src="js/home.js" defer></script>
+    <link rel="stylesheet" href="css/site-upgrade.css">
+<script src="js/site-upgrade.js" defer></script>
 </head>
 
 <body>
@@ -64,72 +66,95 @@
 
     <!-- 3. Navigation Bar -->
 
-    <header class="navbar">
+  <header class="navbar">
 
-        <a href="index.html" class="logo">
+    <a href="index.html" class="logo">
 
-            <svg class="brand-icon" viewBox="0 0 64 64"
-                 aria-hidden="true">
+        <svg class="brand-icon"
+             viewBox="0 0 64 64"
+             aria-hidden="true">
 
-                <g fill="none" stroke="#B0BAFF"
-                   stroke-width="2.5" stroke-linejoin="round">
+            <g fill="none"
+               stroke="#B0BAFF"
+               stroke-width="2.5"
+               stroke-linejoin="round">
 
-                    <path d="M32 3 L57 17 V47
-                             L32 61 L7 47 V17 Z"/>
+                <path d="M32 3 L57 17 V47
+                         L32 61 L7 47 V17 Z"/>
 
-                    <path d="M7 17 L32 32 L57 17
-                             M32 32 V61"/>
+                <path d="M7 17 L32 32 L57 17
+                         M32 32 V61"/>
 
-                    <path d="M32 3 V17 L19 25 V40
-                             L32 47 L45 40 V25 L32 17"/>
-                </g>
+                <path d="M32 3 V17 L19 25 V40
+                         L32 47 L45 40 V25 L32 17"/>
 
-                <g fill="#6666FF">
-                    <circle cx="32" cy="3" r="3"/>
-                    <circle cx="7" cy="17" r="3"/>
-                    <circle cx="57" cy="17" r="3"/>
-                    <circle cx="32" cy="32" r="3"/>
-                    <circle cx="32" cy="61" r="3"/>
-                </g>
+            </g>
 
-            </svg>
+            <g fill="#6666FF">
 
-            <span class="brand-name">
-                ENG<span>.</span>ROADMAP
-            </span>
+                <circle cx="32" cy="3" r="3"/>
+                <circle cx="7" cy="17" r="3"/>
+                <circle cx="57" cy="17" r="3"/>
+                <circle cx="32" cy="32" r="3"/>
+                <circle cx="32" cy="61" r="3"/>
 
-        </a>
+            </g>
 
-        <button class="menu-toggle"
-                id="menu-toggle"
-                aria-label="Toggle navigation"
-                aria-expanded="false"
-                aria-controls="nav-links">
+        </svg>
 
-            <span></span>
-            <span></span>
-            <span></span>
+        <span class="brand-name">
+            ENG<span>.</span>ROADMAP
+        </span>
+
+    </a>
+
+    <button class="menu-toggle"
+            id="menu-toggle"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+            aria-controls="nav-links">
+
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </button>
+
+    <nav class="nav-links" id="nav-links">
+
+        <a href="index.html">Home</a>
+
+        <a href="majors.html">Departments</a>
+
+        <a href="roadmap.html">Roadmap</a>
+
+        <a href="index.html#about">About</a>
+
+        <a href="index.html#process">How It Works</a>
+
+        <a href="index.html#contact">Connect</a>
+
+        <button type="button"
+                id="profile-open"
+                class="home-profile-button">
+
+            Student Profile
 
         </button>
 
-        <nav class="nav-links" id="nav-links">
+        <button type="button" id="site-language">
+            AR
+        </button>
 
-            <a href="index.html">Home</a>
-            <a href="#about">About</a>
-            <a href="#process">How It Works</a>
-            <a href="majors.html">Explore</a>
-            <a href="#contact">Connect</a>
+        <button type="button"
+                id="site-theme"
+                aria-label="Change theme">
+            ☀
+        </button>
 
-            <button type="button"
-                    id="profile-open"
-                    class="home-profile-button">
-                Student Profile
-            </button>
+    </nav>
 
-        </nav>
-
-    </header>
-
+</header>
 
     <main>
 
@@ -561,7 +586,63 @@ Get in touch with our team.
 
     </main>
 
+<section class="team-section" id="team">
 
+    <h2>
+        <span class="team-en">Meet Our Team</span>
+        <span class="team-ar">فريق العمل</span>
+    </h2>
+
+    <p class="team-description">
+        <span class="team-en">
+            The minds behind ENG.ROADMAP
+        </span>
+        <span class="team-ar">
+            العقول المبدعة وراء منصتنا الهندسية
+        </span>
+    </p>
+
+    <div class="team-grid">
+
+        <div class="team-card">
+            <span class="team-number">01</span>
+            <h3>طيف رضوان يوسف</h3>
+        </div>
+
+        <div class="team-card">
+            <span class="team-number">02</span>
+            <h3>اطياف علاء عبد الحسين</h3>
+        </div>
+
+        <div class="team-card">
+            <span class="team-number">03</span>
+            <h3>جنات احمد حمزة</h3>
+        </div>
+
+        <div class="team-card">
+            <span class="team-number">04</span>
+            <h3>مريم عبد القادر عيسى</h3>
+        </div>
+
+        <div class="team-card">
+            <span class="team-number">05</span>
+            <h3>روان احمد حامد</h3>
+        </div>
+
+    </div>
+
+    <div class="supervisor-card">
+
+        <p>
+            <span class="team-en">Supervised By</span>
+            <span class="team-ar">بإشراف</span>
+        </p>
+
+        <h3>م. منى مصطفى</h3>
+
+    </div>
+
+</section>
     <!-- 11. Footer -->
 
     <footer class="main-footer">

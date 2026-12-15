@@ -761,7 +761,7 @@ document.querySelectorAll(".start-btn").forEach(function(button) {
 
             window.location.href =
                 "roadmap.html?major=" +
-                encodeURIComponent(profile.major);
+                encodeURIComponent(profile.major) + "&lang=" + document.documentElement.lang + "&theme=" + (document.documentElement.dataset.theme || "dark");
         }
 
     });
